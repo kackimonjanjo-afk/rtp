@@ -1,0 +1,11 @@
+name: RyzeSpawn
+version: '1.0'
+main: de.ryze.RyzeSpawn
+api-version: '1.21'
+commands:
+  setspawn: { description: Spawn setzen, usage: "/setspawn", permission: ryze.setspawn }
+  spawn: { description: Zum Spawn, usage: "/spawn" }
+  rtp: { description: Zufaelliger Teleport, usage: "/rtp" }
+  rtpq: { description: RTP-Warteschlange, usage: "/rtpq" }
+permissions:
+  ryze.setspawn: { default: op }

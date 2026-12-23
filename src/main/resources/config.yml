@@ -1,0 +1,4 @@
+rtp-welt: world
+# x und z liegen zwischen -radius und +radius
+rtp-radius: 10000
+rtp-wartezeit-sekunden: 30

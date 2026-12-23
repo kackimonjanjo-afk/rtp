@@ -1,4 +1,6 @@
 rtp-welt: world
-# x und z liegen zwischen -radius und +radius
 rtp-radius: 10000
-rtp-wartezeit-sekunden: 30
+nether-welt: world_nether
+nether-radius: 3000
+end-welt: world_the_end
+end-radius: 5000
